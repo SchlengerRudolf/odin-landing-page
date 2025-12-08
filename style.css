@@ -17,6 +17,7 @@ a {
     background-color: #1F2937;
 }
 
+
 .header-container {
     display: flex;
     justify-content: space-between;
@@ -35,7 +36,7 @@ a {
     padding: 0;
 }
 
-.hero-container, .middle-container {
+.hero-container, .middle-container, .quote-container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -98,11 +99,32 @@ a {
     gap: 30px;
 }
 
-.middle-text {
-    width: 120px;
+.middle-text, .mid-img {
+    width: 180px;
 }
 
 .mid-img {
-    height: 120px;
-    width: 120px;
+    height: 180px;
+}
+
+.quote-container {
+    background-color: #E5E7EB;
+    flex-direction: column;
+    padding: 100px 200px;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    width: 800px;
+    margin: 0;
+}
+
+.quote-origin {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-left: 500px;
 }
