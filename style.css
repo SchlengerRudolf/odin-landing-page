@@ -17,7 +17,7 @@ p {
     margin: 0;
 }
 
-.header {
+.header, .footer-container {
     background-color: #1F2937;
 }
 
@@ -40,7 +40,7 @@ p {
     padding: 0;
 }
 
-.hero-container, .middle-container, .quote-container, .cta-container {
+.hero-container, .middle-container, .quote-container, .cta-container, .footer-container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -167,4 +167,9 @@ p {
 
 .cta-text {
     font-size: 13px;
+}
+
+.footer-text {
+    margin: 28px 0;
+    color: white;
 }
