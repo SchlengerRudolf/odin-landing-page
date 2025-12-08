@@ -13,6 +13,10 @@ a {
     font-size: 18px;
 }
 
+p {
+    margin: 0;
+}
+
 .header {
     background-color: #1F2937;
 }
@@ -36,7 +40,7 @@ a {
     padding: 0;
 }
 
-.hero-container, .middle-container, .quote-container {
+.hero-container, .middle-container, .quote-container, .cta-container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -58,22 +62,27 @@ a {
     color: #F9FAF8;
     font-size: 48px;
     font-weight: 900;
-    margin: 0;
 }
 
 .hero-secondary-text {
     color: #E5E7EB;
     font-size: 18px;
-    margin: 0;
 }
 
-.sign-up-hero {
+.sign-up {
     width: 100px;
     height: 30px;
     color: #F9FAF8;
     background-color: #3882F6;
     border-radius: 8px;
+}
+.hero-button {
     border-color: transparent;
+}
+
+.cta-button {
+    border-color: white;
+    border-style: solid;
 }
 
 .hero-image {
@@ -91,6 +100,7 @@ a {
     font-size: 36px;
     font-weight: 900;
     color: #1F2937;
+    margin: 36px 0;
 }
 
 .middle-images, .middle-text-container {
@@ -107,6 +117,10 @@ a {
     height: 180px;
 }
 
+.middle-text {
+    margin: 16px 0;
+}
+
 .quote-container {
     background-color: #E5E7EB;
     flex-direction: column;
@@ -118,13 +132,39 @@ a {
     color: #1F2937;
     font-weight: 300;
     width: 800px;
-    margin: 0;
 }
 
 .quote-origin {
-    margin: 0;
     font-size: 30px;
     font-weight: 900;
     color: #1F2937;
     margin-left: 500px;
+}
+
+.cta-container {
+    background-color: white;
+    padding: 100px 200px;
+}
+
+.cta {
+    background-color: #3882F6;
+    border-radius: 8px;
+    padding: 40px 100px;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    width: 800px;
+}
+
+.cta-heading, .cta-text {
+    color: white;
+}
+
+.cta-heading {
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.cta-text {
+    font-size: 13px;
 }
