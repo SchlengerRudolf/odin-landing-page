@@ -35,12 +35,15 @@ a {
     padding: 0;
 }
 
-.hero-container {
+.hero-container, .middle-container {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 100px 200px;
+}
+
+.hero-container {
     gap: 20px;
+    padding: 100px 200px;
 }
 
 .left-hero {
@@ -77,6 +80,29 @@ a {
     height: 225px;
 }
 
-.cat {
-    height: 200px;
+.middle-container {
+    flex-direction: column;
+    padding: 0 200px;
+    padding-bottom: 100px;
+}
+
+.middle-heading {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+.middle-images, .middle-text-container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.middle-text {
+    width: 120px;
+}
+
+.mid-img {
+    height: 120px;
+    width: 120px;
 }
